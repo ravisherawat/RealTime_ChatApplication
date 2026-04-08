@@ -1,0 +1,78 @@
+.messageWrapper {
+  display: flex;
+  margin-bottom: 12px;
+  width: 100%;
+}
+
+.sent {
+  justify-content: flex-end;
+}
+
+.received {
+  justify-content: flex-start;
+}
+
+.bubble {
+  max-width: 65%;
+  padding: 8px 10px;
+  border-radius: 8px;
+  position: relative;
+  font-size: 0.95rem;
+  line-height: 1.4;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+}
+
+/* Tails */
+.bubble::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  width: 0;
+  height: 0;
+  border-style: solid;
+}
+
+.sent .bubble {
+  background-color: var(--msg-sent);
+  border-top-right-radius: 0;
+}
+.sent .bubble::before {
+  right: -8px;
+  border-width: 0 8px 10px 0;
+  border-color: transparent var(--msg-sent) transparent transparent;
+}
+
+.received .bubble {
+  background-color: var(--msg-received);
+  border-top-left-radius: 0;
+}
+.received .bubble::before {
+  left: -8px;
+  border-width: 0 0 10px 8px;
+  border-color: transparent transparent transparent var(--msg-received);
+}
+
+.text {
+  word-break: break-word;
+}
+
+.meta {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  margin-top: 4px;
+  gap: 4px;
+}
+
+.time {
+  font-size: 0.65rem;
+  color: var(--text-secondary);
+}
+
+/* Used just to simulate read ticks */
+.ticks {
+  font-size: 0.75rem;
+  color: #53bdeb; /* Blue ticks for read receipt */
+}

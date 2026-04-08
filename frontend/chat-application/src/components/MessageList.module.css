@@ -1,0 +1,19 @@
+.listContainer {
+  flex: 1;
+  padding: 20px 5% 10px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.dateDivider {
+  align-self: center;
+  background-color: var(--bg-panel);
+  color: var(--text-secondary);
+  font-size: 0.75rem;
+  padding: 6px 12px;
+  border-radius: 6px;
+  margin: 10px 0;
+  box-shadow: var(--shadow-sm);
+  text-transform: uppercase;
+}
