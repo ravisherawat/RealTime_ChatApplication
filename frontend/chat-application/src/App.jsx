@@ -4,7 +4,8 @@ import ChatArea from './components/ChatArea';
 import styles from './App.module.css';
 
 function App() {
-  const { messages, sendMessage } = useWebSocket("ws://127.0.0.1:8000/ws");
+  const wsUrl = import.meta.env.VITE_WS_URL || "ws://127.0.0.1:8000/ws";
+  const { messages, sendMessage } = useWebSocket(wsUrl);
 
   return (
     <div className={styles.appContainer}>
