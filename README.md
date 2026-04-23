@@ -205,3 +205,9 @@ VITE_WS_URL=ws://127.0.0.1:8001/ws
 ## License
 
 No license file is currently defined in this repository. Add one if this project will be shared publicly.
+## Contributors
+
+| Name | Role | GitHub |
+|------|------|--------|
+| Rudraksh Sachdev | Developer | [@Rudrakshsachdev](https://github.com/Rudrakshsachdev) |
+| Ravi Sherawat | Tester | [@ravisherawat](https://github.com/ravisherawat) |
